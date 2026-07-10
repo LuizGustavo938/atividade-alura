@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Aventura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Tela inicial -->
+    <div class="passo ativo" id="passo-0">
+        <h1>Minha Aventura</h1>
+        <p>Bem-vindo! Clique no botão abaixo para começar.</p>
+
+        <button class="btn-proximo" data-proximo="1">
+            Iniciar
+        </button>
+    </div>
+
+    <!-- Passo 1 -->
+    <div class="passo" id="passo-1">
+        <h2>Você está na entrada da floresta.</h2>
+
+        <button class="btn-proximo" data-proximo="2">
+            Entrar na floresta
+        </button>
+    </div>
+
+    <!-- Passo 2 -->
+    <div class="passo" id="passo-2">
+        <h2>Você encontrou uma bifurcação.</h2>
+
+        <button class="btn-voltar" data-voltar="1">
+            Voltar
+        </button>
+
+        <button class="btn-proximo" data-proximo="3">
+            Seguir em frente
+        </button>
+    </div>
+
+    <!-- Passo 3 -->
+    <div class="passo" id="passo-3">
+        <h2>Parabéns! Você terminou a aventura.</h2>
+
+        <button class="btn-voltar" data-voltar="2">
+            Voltar
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
